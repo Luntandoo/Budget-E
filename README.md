@@ -84,6 +84,8 @@ Budget-E-MOB-Application/
 │       ├── reminder_tabs_example.png
 │       └── spending_graph_sample.png
 
+---
+
 ###  Getting Started
 Follow these steps to get Budget-E up and running on your machine:
   Clone the Repository
@@ -99,8 +101,11 @@ o	Enable Firebase Authentication and Firebase Realtime Database in the Firebase 
 o	Add your image resources to res/drawable/ as needed.
 Run the App
 •	Sync Gradle and run the app on an Android emulator or physical device.
+---
+
 ###  Demo Video
  Watch Our App Walkthrough:
+---
 
 ###  Assets Folder
 This repository includes a dedicated /assets/images/ folder containing:
@@ -109,19 +114,23 @@ This repository includes a dedicated /assets/images/ folder containing:
 •	Main dashboard interface screenshot
 •	Smart Reminder tab view illustrations
 These visuals support presentations, onboarding guides, and documentation. Feel free to update or expand them as the app evolves.
+---
 
 ###  Updated Planning and Design Document
 
+---
 
 ###  GitHub Actions
 We’ve integrated GitHub Actions for continuous integration:
 •	Linting: Automatically checks for syntax and formatting issues on each push.
 •	Build Verification: Ensures the app compiles correctly.
 •	Future Integration-Ready: Placeholder for automated testing and deployment.
+---
 
 ###  License
 This project is licensed under the MIT License.
 Please see the LICENSE file in the repository for full terms.
+---
 
 ###  Acknowledgments
 Special thanks to our lecturers and reviewers for their guidance.
