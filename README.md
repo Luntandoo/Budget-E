@@ -1,8 +1,7 @@
-README FILE
-# ✨ Authors
+#  Authors
 1. Noluthando Mohoni - ST10246312  
-2. Mokran Ait Amara - ST10303286  
-3. Moosa Sibiya - ST10365787  
+2.  Moosa Sibiya - ST10365787 
+3. Mokran Ait Amara - ST10303286  
 
 ---
 
@@ -62,7 +61,7 @@ README FILE
 
 ## 📂 Project Structure
 
-```bash
+bash
 Budget-E-MOB-Application/
 ├── app/
 │   └── src/
@@ -100,17 +99,24 @@ o	Enable Firebase Authentication and Firebase Realtime Database in the Firebase 
 o	Add your image resources to res/drawable/ as needed.
 Run the App
 •	Sync Gradle and run the app on an Android emulator or physical device.
+
 ###  Demo Video
  Watch Our App Walkthrough:
-https://youtube.com/@submissionsbcad?si=_hSX2dyEU2KC-6yC
+
 ###  Assets Folder
 This repository includes a dedicated /assets/images/ folder containing:
-•	✅ App icon (PNG and vector format)
-•	✅ Splash screen animation preview
-•	✅ Main dashboard interface screenshot
-•	✅ Graph visualisation examples
-•	✅ Smart Reminder tab view illustrations
-🗂️ These visuals support presentations, onboarding guides, and documentation. Feel free to update or expand them as the app evolves.
+•	 App icon (PNG and vector format)
+•	Splash screen animation preview
+•	 Main dashboard interface screenshot
+•	Graph visualisation examples
+•	Smart Reminder tab view illustrations
+
+You can download the full ZIP of all UI and icon assets used in this project below:
+ [Download Asset Pack (ZIP)](https://github.com/VCSTDN2024/prog7313-part3-poe-budget-e/releases/download/v1.0/budget-e-assets.zip)
+
+###  Updated Planning and Design Document 
+You can download the full zip of the document below:
+
 
 ###  GitHub Actions
 We’ve integrated GitHub Actions for continuous integration:
@@ -125,7 +131,6 @@ Please see the LICENSE file in the repository for full terms.
 ###  Acknowledgments
 Special thanks to our lecturers and reviewers for their guidance.
 This project was inspired by design and UX best practices from:
-•	UXDA (User Experience Design Agency)
-•	Android Developers documentation
+•	UX Designs (User Experience)
 •	Qapital App’s gamified savings concept
 
