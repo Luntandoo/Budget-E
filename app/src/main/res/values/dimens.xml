@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="turn_text_size">32sp</dimen>
+    <dimen name="turn_margin_top">24dp</dimen>
+    <dimen name="board_padding">16dp</dimen>
+    <dimen name="score_text_size">20sp</dimen>
+</resources>

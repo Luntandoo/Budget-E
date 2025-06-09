@@ -1,3 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Budget-E_Moble_App</string>
+    <!-- Common Reusable Strings -->
+    <string name="app_name" translatable="false">Budget-E_Mobile_App</string>
+    <string name="next" translatable="false">Next</string>
+    <string name="sign_up" translatable="false">Sign Up</string>
+    <string name="email" translatable="false">Email</string>
+    <string name="my_account_title" translatable="false">My Account</string>
+    <string name="full_name" translatable="false">Full Name</string>
+    <string name="phone_number" translatable="false">Phone Number</string>
+    <string name="save_changes" translatable="false">Save Changes</string>
+    <string name="password" translatable="false">Password</string>
+    <string name="or_login_with">Or login with</string>
+
+    <!-- Splash and Sign Up Strings -->
+    <string name="budget_e">BUDGET-E</string>
+    <string name="budget_with_ease">Budget With Ease</string>
+    <string name="get_started">Get Started</string>
+    <string name="app_logo_desc">App Logo</string>
+    <string name="create_account">Create an account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in">Sign In</string>
+    <!-- Onboarding Strings -->
+    <string name="onboarding_image_description">Rewards onboarding illustration</string>
+    <string name="achieve_rewards">Achieve Rewards</string>
+    <string name="achieve_rewards_description">Earn points and unlock achievements as you explore and interact. The more you play, the more you gain.</string>
+    <string name="onboarding2_image_description">Illustration for cloud sync</string>
+    <string name="seamless_cloud_sync">Seamless Cloud Sync</string>
+    <string name="cloud_sync_description">Enjoy automatic backups and instant access to your information wherever you are.</string>
+    <string name="onboarding3_image_description">Customised categories illustration</string>
+    <string name="customised_categories">Customised Categories</string>
+    <string name="customised_categories_description">Tailor your budget with categories that match your lifestyle. Personalise to stay organised.</string>
+
+    <!-- Congrats Screen Strings -->
+    <string name="congrats_image_description">Congratulations tick illustration</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="congratulations_description">Your account has been successfully created.</string>
+
+    <!-- Login Screen Strings -->
+    <string name="login">Login</string>
+    <string name="welcome_back_user">Welcome back, User</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">No Account</string>
+    <string name="google_login">Login with Google</string>
+    <string name="facebook_login">Login with Facebook</string>
+    <string name="apple_login">Login with Apple</string>
+
+    <!-- Forgot Password Screen Strings -->
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Enter your email address below and we will send you instructions to reset your password.</string>
+    <string name="send_instructions">Send Instructions</string>
+    <!-- Verify Code Screen Strings -->
+    <string name="verify_code_title">Verify Code</string>
+    <string name="verify_code_subtitle">Enter the 4-digit code sent to your email address.</string>
+    <string name="verify">Verify</string>
+    <string name="cancel">Cancel</string>
+    <string name="verify_code_image_description">Verification illustration</string>
+
+    <!-- OTP Digit Hints -->
+    <string name="otp_digit_hint_0">Enter first digit</string>
+    <string name="otp_digit_hint_1">Enter second digit</string>
+    <string name="otp_digit_hint_2">Enter third digit</string>
+    <string name="otp_digit_hint_3">Enter fourth digit</string>
+
+    <!-- Reset Password Screen Strings -->
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Set your new password for your account.</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="reset_password_button">Reset Password</string>
+
+    <!-- Profile Settings Screen Strings -->
+    <string name="user_name">Moosa Khoza</string>
+    <string name="my_account">My Account</string>
+    <string name="help_center">Help Center</string>
+    <string name="settings">Settings</string>
+    <string name="profile_image_description">User profile picture</string>
+    <string name="profile_bottom_text">
+        You joined Budget-E on June 2025. It’s been 1 month since then. Our mission is still the same — helping you better manage your finances with ease.
+    </string>
+
+    <!-- Help Center Screen Strings -->
+    <string name="help_center_title">Help Center</string>
+    <string name="faq">FAQ</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="customer_service">Customer Services</string>
+    <string name="whatsapp">WhatsApp</string>
+    <string name="facebook">Facebook</string>
+    <string name="twitter">Twitter</string>
+    <string name="instagram">Instagram</string>
+    <!-- Help Chat Screen Strings -->
+    <string name="customer_service_title">Customer Service</string>
+    <string name="video_call">Video Call</string>
+    <string name="voice_call">Voice Call</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="incoming_message">Hi, how are you today, are there any improvements?</string>
+    <string name="outgoing_message">It has gotten worse, I keep thinking weird things.</string>
+    <string name="message_hint">Message…</string>
+
+    <!-- Settings Screen Strings -->
+    <string name="settings_title">Settings</string>
+    <string name="general">General</string>
+    <string name="reset_password_settings">Reset Password</string>
+    <string name="notifications">Notifications</string>
+    <string name="security">Security</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_desc">Choose what data you share with us</string>
+    <string name="logout">Logout</string>
+    <string name="footer_text">Budget-E © 2025 v1.0</string>
+    <string name="arrow">Arrow Icon</string>
+
+    <!-- Home Screen Strings -->
+    <string name="greeting_moosa">Hi, Moosa Khoza</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="expense_button">Expense +</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="balance_amount">R2,548</string>
+    <string name="income_value">Income\nR1,840.50</string>
+    <string name="expenses_value">Expenses\nR2,500</string>
+    <string name="budget_spent">Budget Spent</string>
+    <string name="budget_spent_value">R900.00</string>
+    <string name="budget_left">Budget Left</string>
+    <string name="budget_left_value">R20.00</string>
+    <string name="track_spending">Track Spending</string>
+    <string name="track_spending_subtext">Improve your habits</string>
+
+    <!-- Expenses List -->
+    <string name="eating_out">Eating out</string>
+    <string name="family">Family</string>
+    <string name="entertainment">Entertainment</string>
+    <string name="transportation">Transportation</string>
+    <string name="personal">Personal</string>
+    <string name="gift_donation">Gift &amp; Donation</string>
+    <string name="expense_amount">R800</string>
+    <!-- Bottom Navigation Tabs -->
+    <string name="overview">Overview</string>
+    <string name="budget">Budget</string>
+    <string name="savings">Savings</string>
+    <string name="rewards">Rewards</string>
+    <string name="profile">Profile</string>
+    <string name="nav_overview">Overview</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Add Expense Screen -->
+    <string name="add_expense_title">Add Expense</string>
+    <string name="history">History</string>
+    <string name="label_name">Name</string>
+    <string name="label_amount_expense">Amount</string>
+    <string name="label_date">Date</string>
+    <string name="label_invoice">Invoice</string>
+    <string name="label_category_type">Category Type</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_amount_expense">Enter Amount</string>
+    <string name="hint_date">Select Date</string>
+    <string name="attach_invoice">Attach Invoice</string>
+    <string name="add_expense">Add Expense</string>
+
+    <!-- Spinner (Categories) -->
+    <string-array name="expense_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Entertainment</item>
+        <item>Personal</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Transaction History Screen Strings -->
+    <string name="transaction_history">Transaction History</string>
+    <string name="search_transactions">Search transactions</string>
+    <string name="transaction_list">List of recent transactions</string>
+    <string name="transaction_title_example">Groceries</string>
+    <string name="transaction_subtitle_example">Pick n Pay, 28 Apr 2025</string>
+    <string name="transaction_amount_example">-R450.00</string>
+
+    <!-- Budget Creation Screen -->
+    <string name="create_your_budget">Create your budget</string>
+    <string name="create_budget_subtext">Set the maximum you’d like to spend each week or month? Type in the amount below</string>
+    <string name="label_budget_type">Type of Budget</string>
+    <string name="label_start_date">Cycle of budget</string>
+    <string name="label_end_date">Cycle of budget</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_category">Category</string>
+    <string name="hint_start_date">Pick a start date</string>
+    <string name="hint_end_date">Pick an end date</string>
+    <string name="hint_amount_budget">Select an amount</string>
+    <string name="create_budget">Create Budget</string>
+
+    <!-- Spinner Options -->
+    <string-array name="budget_types">
+        <item>Monthly Budget</item>
+        <item>Weekly Budget</item>
+    </string-array>
+    <string-array name="budget_categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Entertainment</item>
+        <item>Personal</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Savings Dashboard Screen Strings -->
+    <string name="active_savings">Active Savings</string>
+    <string name="goal_title">Cape Town Road Trip</string>
+    <string name="goal_amount">R15,000</string>
+    <string name="savings_title">Savings</string>
+    <string name="plan_title">Plan Your Future!</string>
+    <string name="plan_description">Let’s create a brand new savings target for your awesome future!</string>
+    <string name="create_now">Create Now</string>
+    <string name="plan_image">Savings target illustration</string>
+
+    <!-- Saving Goals Screen -->
+    <string name="saving_goals_image">Savings goal illustration</string>
+    <string name="pick_rule_type">Pick a Rule Type</string>
+    <string name="spend_less_rule">Spend Less Rule</string>
+    <string name="two_week_rule">2 Week Rule</string>
+    <string name="guilty_pleasure_rule">Guilty Pleasure Rule</string>
+    <string name="if_not_this_then_that">IF NOT THIS THEN THAT Rule</string>
+    <string name="long_term_financial_goals">Long-term Financial Goals</string>
+    <string name="buy_car">Buy a new car</string>
+    <string name="buy_iphone">Buy a new iPhone</string>
+    <string name="vacation">Vacation</string>
+    <string name="housing">Housing</string>
+    <string name="saving_goals">Saving goals</string>
+    <string name="create_your_rule">Create your Rule</string>
+    <string name="create_rule">Create Rule</string>
+    <string name="category_spend_less">Category: Spend Less Rule</string>
+    <string name="buy_less_coffee">Buy less coffee</string>
+    <string name="label_spend_less_than">Spend less than</string>
+    <string name="label_at">At</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_toward">Toward</string>
+    <string name="hint_amount">Enter the amount</string>
+    <string name="hint_location">Enter the location</string>
+    <string name="hint_date_range">Enter the date range</string>
+    <string name="hint_long_term_goal">Enter the long term goal to put it towards</string>
+
+    <!-- Reward Screen Strings -->
+    <string name="extra_points">Want to Earn\nExtra Points?</string>
+    <string name="games_available">Games available this week</string>
+    <string name="see_all">See All</string>
+    <string name="games">Games</string>
+    <string name="daily_rewards">Daily Rewards</string>
+    <string name="challenges">Challenges</string>
+    <string name="top_investors">Top Investors</string>
+    <string name="desc_coin_icon">Coin icon</string>
+    <string name="desc_games_icon">Games icon</string>
+    <string name="desc_daily_reward_icon">Daily reward icon</string>
+    <string name="desc_challenges_icon">Challenges icon</string>
+    <string name="desc_top_investors_icon">Top investors icon</string>
+    <!-- Tic Tac Toe Start Screen Strings -->
+    <string name="ready_to_play">Ready to play Tic Tac Toe?</string>
+    <string name="click_here">Click Here</string>
+
+    <!-- Notifications Screen -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_subtitle">Manage your notification preferences</string>
+    <string name="enable_push_notifications">Enable Push Notifications</string>
+    <string name="enable_email_notifications">Enable Email Notifications</string>
+
+    <!-- Privacy Policy Screen -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_content">
+        This app collects and uses personal information in accordance with our privacy policy.
+        By using this app, you agree to the collection and use of your data as described herein.
+        1. Information Collection:
+        - We collect data such as device information, usage data, and account details.
+        2. Data Usage:
+        - Your data is used to improve app functionality, personalize content, and provide support.
+        3. Data Sharing:
+        - We do not share your data with third parties unless required by law.
+        4. Security:
+        - We implement industry-standard security measures to protect your data.
+        For more details, please contact us at support@example.com.
+    </string>
+
+    <!-- Smart Expense Reminder Screen -->
+    <string name="smart_expense_title">Smart Expense Reminder</string>
+    <string name="smart_expense_description">Hey there! I am RemindMe, your smart expense assistant. Got any recurring bills or upcoming payments? No problem! I’ll send you timely reminders right to your phone, so you can stay on top of your finances and focus on what truly matters.</string>
+    <string name="tab_set_bill">Set Bill</string>
+    <string name="tab_reminders">Reminders</string>
+    <string name="tab_paid_bills">Paid Bills</string>
+    <string name="add_bill_title">Add Bill</string>
+    <string name="add_bill_description">Manually add a different bill</string>
+    <string name="add_icon_desc">Add Icon</string>
+
+    <!-- Add Bill Screen -->
+    <string name="bill_title">Bill Title</string>
+    <string name="amount">Amount</string>
+    <string name="deadline_date">Deadline Date</string>
+    <string name="save_bill">Save Bill</string>
+    <string-array name="repeat_options">
+        <item>Once</item>
+        <item>Weekly</item>
+        <item>Monthly</item>
+    </string-array>
+
+    <!-- Reminder List Screen -->
+    <string name="reminders_title">Reminders</string>
+    <string name="reminder_sample_title">Internet</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="mark_as_paid">Mark as paid</string>
+    <string name="snooze">Snooze</string>
+    <string name="sample_days_count">30</string>
+    <string name="days_label">Days</string>
+    <string name="days_remaining">Days Remaining</string>
+    <string name="days_past">days past</string>
+    <string name="overdue_bill_prefix">You have</string>
+    <string name="overdue_bill_suffix">Over Due Bill</string>
+    <string name="view_more_details">View more details</string>
+    <string name="pay_all">Pay All</string>
+    <string name="options_menu">Options</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel_reminder">Cancel</string>
+    <string name="reminder_list_desc">List of saved reminders</string>
+    <string name="days_remaining_desc">%1$d Days Remaining</string>
+    <string name="menu_edit">Edit</string>
+    <string name="menu_delete">Delete</string>
+    <string name="menu_cancel">Cancel</string>
+    <string name="no_reminders_yet">No reminders yet</string>
+    <!-- Paid Bills Screen Strings -->
+    <string name="paid_bills_title">Paid Bills</string>
+    <string name="paid_bills_description">Here’s a list of all bills you have already paid. Track your spending history and stay on top of your finances.</string>
+    <string name="bill_title_label">Bill Title</string>
+    <string name="bill_amount_label">Amount</string>
+    <string name="bill_paid_date_label">Paid on</string>
+    <string name="paid_bills_list">List of paid bills</string>
+    <string name="sample_bill_title">Electricity</string>
+    <string name="sample_bill_amount">R550.00</string>
+    <string name="sample_bill_paid_date">Paid on: 27 May 2025</string>
+
+    <!-- Tic Tac Toe Screen Strings -->
+    <string name="player_x_score">Player X Score: </string>
+    <string name="player_o_score">Player O Score: </string>
+    <string name="reset">Reset</string>
+    <string name="turn_player_x">Turn: Player X</string>
+    <string name="turn_player_o">Turn: Player O</string>
+    <string name="game_draw">It\'s a Draw!</string>
+    <string name="player_x_wins">Player X Wins!</string>
+    <string name="player_o_wins">Player O Wins!</string>
+    <string name="reset_game">Reset Game</string>
+    <string name="player_score">Player: %1$d</string>
+    <string name="computer_score">Computer: %1$d</string>
+    <string name="reset_password">reset_password\n</string>
+    <string name="my_account_image_description">my_account_image_description\n</string>
+    <string name="goal_progress">30%% of 100%% has been achieved</string>
+    <string name="back_home">back_home</string>
+
+
+    <!-- Smart Reminder Tabs -->
+
 </resources>

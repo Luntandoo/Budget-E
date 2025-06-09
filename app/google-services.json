@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947326720815",
+    "project_id": "budget-e-app",
+    "storage_bucket": "budget-e-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947326720815:android:8e4202d8529f4005b95fda",
+        "android_client_info": {
+          "package_name": "com.example.budget_e_moble_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJPEfrRZHqki6cO2-dW71OlyQz4pe0osY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

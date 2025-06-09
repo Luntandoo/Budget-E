@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.budget_e_moble_app" />
+                  <option name="mobileSdkAppId" value="1:947326720815:android:8e4202d8529f4005b95fda" />
+                  <option name="projectId" value="budget-e-app" />
+                  <option name="projectNumber" value="947326720815" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

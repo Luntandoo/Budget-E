@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="primary">#0D54E1</color>
+    <color name="primary_dark">#0A3EB2</color>
+    <color name="accent">#FF4081</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="tic_x_color">#0D54E1</color>
+    <color name="tic_o_color">#FF0000</color>
+    <color name="colorPrimary">#0D54E1</color> <!-- Dark blue to match your app -->
+    <color name="teal_700">#008080</color> <!-- Teal for contrast -->
+    <color name="gray_light">#D3D3D3</color>
+    <color name="gray_medium">#888888</color>
+    <color name="gray_dark">#444444</color>
+    <color name="blue_primary">#4F6DE6</color>
+    <color name="grey">#999999</color>
+    <color name="blue_main">#007BFF</color> <!-- Example: A standard blue, replace with your desired blue -->
+    <color name="grey_text">#6c757d</color> <!-- Example: A common grey for text, replace with your desired grey -->
 </resources>

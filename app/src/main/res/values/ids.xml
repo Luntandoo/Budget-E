@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="textDeadline" type="id" />
+    <item name="textStatus" type="id" />
+    <item name="btnSmartReminder" type="id" />
+    <item name="btnTransactionHistory" type="id" />
+    <item name="btnTicTacToe" type="id" />
+    <item name="btnHelpCenter" type="id" />
+    <item name="btnNotifications" type="id" />
+    <item name="btnPrivacyPolicy" type="id" />
+    <item name="btnGoalDetails" type="id" />
+    <item name="btnSeeAllGames" type="id" />
+    <item name="btnCreateRule" type="id" />
+    <item name="recyclerViewHistory" type="id" />
+    <item name="ruleTypeText" type="id" />
+    <item name="amountText" type="id" />
+    <item name="locationText" type="id" />
+    <item name="durationText" type="id" />
+    <item name="goalText" type="id" />
+    <item name="pieChart" type="id" />
+</resources>
