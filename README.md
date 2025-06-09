@@ -1,4 +1,4 @@
-README FILE# Authors
+# Authors
 1. Noluthando Mohoni - ST10246312  
 2. Mokran Ait Amara - ST10303286  
 3. Moosa Sibiya - ST10365787  
