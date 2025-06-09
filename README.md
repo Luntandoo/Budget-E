@@ -83,10 +83,9 @@ Budget-E-MOB-Application/
 │       ├── dashboard_overview.png
 │       ├── reminder_tabs_example.png
 │       └── spending_graph_sample.png
-
 ---
 
-###  Getting Started
+## Getting Started
 Follow these steps to get Budget-E up and running on your machine:
   Clone the Repository
 bash
