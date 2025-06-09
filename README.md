@@ -92,7 +92,7 @@ Follow these steps to get Budget-E up and running on your machine:
 
 ### 🔄 Clone the Repository
 
-```bash
+bash
 git clone https://github.com/your-username/budget-e.git
 Open and Configure the Project
 Open the project in Android Studio.
@@ -106,6 +106,8 @@ Enable Firebase Authentication and Firebase Realtime Database in the Firebase Co
 Assets:
 
 Add your image resources to res/drawable/ as needed.
+
+---
 
 ### Run the App
 
